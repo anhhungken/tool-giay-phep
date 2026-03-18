@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tool Cấp Giấy Phép Tần Số</title>
+    <meta charset="UTF-8">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/docxtemplater/3.37.2/docxtemplater.js"></script>
+    <script src="https://unpkg.com/pizzip@3.1.4/dist/pizzip.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/FileSaver.js/2.0.5/FileSaver.min.js"></script>
+</head>
+<body>
+    <h2>NHẬP THÔNG TIN GIẤY PHÉP</h2>
+    <form id="permitForm">
+        <label>Tên đơn vị:</label><br>
+        <input type="text" id="ten_don_vi" placeholder="Ví dụ: Công ty A"><br><br>
+
+        <label>Tần số (MHz):</label><br>
+        <input type="text" id="tan_so" placeholder="Ví dụ: 400.050"><br><br>
+
+        <label>Ngày hết hạn:</label><br>
+        <input type="date" id="ngay_het_han"><br><br>
+
+        <button type="button" onclick="generateDocument()">XUẤT FILE WORD</button>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>
